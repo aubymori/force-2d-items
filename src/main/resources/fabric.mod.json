@@ -1,30 +1,30 @@
 {
 	"schemaVersion": 1,
-	"id": "example_mod",
+	"id": "force-2d-items",
 	"version": "${version}",
-	"name": "Example mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Force 2D Items",
+	"description": "Forces dropped items to render in 2D",
 	"authors": [
-		"Me!"
+		"aubymori"
 	],
 	"contact": {
-		"homepage": "https://example.com/",
-		"sources": "https://github.com/OrnitheMC/ornithe-template-mod"
+		"homepage": "https://github.com/aubymori/force-2d-items",
+		"sources": "https://github.com/aubymori/force-2d-items"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/example_mod/icon.png",
+	"icon": "assets/force-2d-items/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"init": [
-			"com.example.example_mod.ExampleMod"
+			"aubymori.force2ditems.Force2DItems"
 		]
 	},
 	"mixins": [
-		"example_mod.mixins.json"
+		"force-2d-items.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.14.21",
-		"minecraft": "1.7.2",
+		"minecraft": ">=1.4.6 <=1.4.7",
 		"osl-entrypoints": ">=0.4.0"
 	}
 }
